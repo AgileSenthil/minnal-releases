@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions, ideas, or anything with personal details
+    url: mailto:MinnalZone@outlook.com
+    about: E-mail us privately.
+  - name: A security problem
+    url: https://github.com/AgileSenthil/minnal-releases/blob/main/SECURITY.md
+    about: Please report privately, not as an issue.
