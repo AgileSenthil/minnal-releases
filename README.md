@@ -3,6 +3,8 @@
 <h1 align="center">Minnal</h1>
 <p align="center"><b>Your tasks, done in a flash.</b><br>A private task manager for Windows. Beta.</p>
 
+<p align="center">💬 <b>Follow up on WhatsApp in one tap</b> · 🔒 <b>Private:</b> no account, your tasks stay on your PC · 🌅 <b>Plan my day</b> and 🗓 <b>Weekly review</b> built in · <b>Free</b></p>
+
 <p align="center"><a href="https://github.com/AgileSenthil/minnal-releases/releases/latest"><b>⬇ Download the latest version</b></a> · <a href="#install">How to install</a> · <a href="PRIVACY.md">Privacy</a> · <a href="TERMS.md">Terms</a> · <a href="#help-and-feedback">Help</a></p>
 
 ---
@@ -15,11 +17,15 @@ This page is the home of Minnal's downloads. It holds the installers, their chec
 
 *Screenshots from Minnal's built-in demo: the tasks and meetings are made-up samples.*
 
-<p align="center"><img src="assets/screens/today.png" width="860" alt="Today: overdue and today's tasks with one-tap buttons, today's meetings, and Plan my day"><br><b>Today.</b> Everything due, with one tap to finish it, move it or send a reminder.</p>
+<p align="center"><img src="assets/screens/whatsapp.png" width="860" alt="Waiting for: a task waiting on Ravi for 4 days, with the reminder message written and an Open WhatsApp button"><br><b>Follow up on WhatsApp.</b> Minnal tracks who owes you what, writes the reminder and opens WhatsApp with it. You press Send.</p>
 
-<p align="center"><img src="assets/screens/quick-add.png" width="860" alt="Quick add: a task typed in plain words, with the day, time, repeat, project, priority and length picked out"><br><b>Quick add.</b> Type it the way you'd say it.</p>
+<p align="center"><img src="assets/screens/plan-my-day.png" width="860" alt="Plan my day: three steps, overdue tasks with one-tap buttons, and the morning digest"><br><b>Plan my day.</b> A few minutes each morning: carry over, pick today, block the time.</p>
 
-<p align="center"><img src="assets/screens/week.png" width="860" alt="Week: tasks along the top and meetings in the calendar grid"><br><b>Week.</b> Your tasks and your calendar in one place.</p>
+<p align="center"><img src="assets/screens/weekly-review.png" width="860" alt="Weekly review: seven steps, one-tap buttons for each item, and a weekly reminder"><br><b>Weekly review.</b> Seven short steps once a week, so nothing slips.</p>
+
+<p align="center"><img src="assets/screens/today.png" width="860" alt="Today: overdue and today's tasks with one-tap buttons, today's meetings, and Plan my day"><br><b>Today.</b> Everything due, with one tap to finish it, move it or send a reminder, and your meetings beside it.</p>
+
+<p align="center"><img src="assets/screens/run-rate.png" width="860" alt="Run rate, marked Coming soon: a preview with sample data of what helpers finished each day"><br><b>Run rate (coming soon).</b> A preview with sample data: what your helpers got done, and a switch to pause them. Not in this beta.</p>
 
 ## Contents
 
@@ -39,12 +45,14 @@ This page is the home of Minnal's downloads. It holds the installers, their chec
 
 ## What Minnal does
 
+- **WhatsApp follow-ups.** **Waiting for** keeps what other people owe you and for how long. One tap writes the reminder and opens WhatsApp with it; you press Send. Minnal never sends anything by itself.
 - **One tap, everywhere.** Every list has **Done**, **Reschedule** (today, tomorrow, next week, or a date) and **WhatsApp**: Minnal writes the reminder and opens WhatsApp with it; you press Send.
-- **Plan my day.** Three short steps each morning: carry over what's overdue, pick what you'll really do today, and block time for it.
+- **Plan my day.** Three short steps each morning: carry over what's overdue, pick what you'll really do today, and block time for it. A morning notification can open it for you.
 - **Your calendar beside your tasks.** Sign in with Google, or add any calendar (Outlook, iCloud…) by its private link. Meetings appear on Today and in the Week, and count as busy time. Put a task into Google Calendar when you want to.
 - **Reminders.** Windows notifications before a meeting, a task with a time, or a time block, even with the Minnal window closed.
 - **Type it the way you say it.** `Pay electricity bill tomorrow 6pm` or `Call Ramesh every monday @Family`: Minnal reads the date, the repeat and the project.
-- **Focus, review and goals.** A focus timer that logs the time worked, a weekly review, goals linked to tasks, templates for lists you repeat, and repeating tasks.
+- **Weekly review.** Seven short steps once a week (Inbox, overdue, waiting for, projects and goals, someday, next week, stale), with a reminder on the day you choose.
+- **Focus and goals.** A focus timer that logs the time worked, goals linked to tasks, templates for lists you repeat, and repeating tasks.
 - **People.** The people you remind, with their WhatsApp number or e-mail, so a reminder goes to the right person in one tap.
 - **Safe with your data.** A copy saved every day, export at any time, and Windows Hello so only you can change your tasks.
 - **Try it first.** A demo with sample tasks shows how everything works without touching your own list.
