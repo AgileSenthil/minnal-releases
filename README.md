@@ -11,8 +11,19 @@
 
 This page is the home of Minnal's downloads. It holds the installers, their checksums and the release notes. Minnal's source code is not published here.
 
+## See it
+
+*Screenshots from Minnal's built-in demo: the tasks and meetings are made-up samples.*
+
+<p align="center"><img src="assets/screens/today.png" width="860" alt="Today: overdue and today's tasks with one-tap buttons, today's meetings, and Plan my day"><br><b>Today.</b> Everything due, with one tap to finish it, move it or send a reminder.</p>
+
+<p align="center"><img src="assets/screens/quick-add.png" width="860" alt="Quick add: a task typed in plain words, with the day, time, repeat, project, priority and length picked out"><br><b>Quick add.</b> Type it the way you'd say it.</p>
+
+<p align="center"><img src="assets/screens/week.png" width="860" alt="Week: tasks along the top and meetings in the calendar grid"><br><b>Week.</b> Your tasks and your calendar in one place.</p>
+
 ## Contents
 
+- [See it](#see-it)
 - [What Minnal does](#what-minnal-does)
 - [Your privacy in short](#your-privacy-in-short)
 - [What you need](#what-you-need)
