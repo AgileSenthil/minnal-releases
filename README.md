@@ -65,6 +65,8 @@ The full statement is in [PRIVACY.md](PRIVACY.md).
 
 On the [latest release](https://github.com/AgileSenthil/minnal-releases/releases/latest), under **Assets**, download **`MinnalSetup-<version>.exe`**.
 
+Ignore the two **Source code** files in the list. GitHub adds them to every release by itself and they can't be removed. They contain only the pages you're reading now, not Minnal.
+
 Edge may say the file "isn't commonly downloaded". That is because the beta is new. Choose **⋯ → Keep → Keep anyway**, but only for a file from this page.
 
 ### 2. Check it's the real file (recommended, one minute)
