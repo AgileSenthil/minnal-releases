@@ -233,6 +233,7 @@ Windows **Settings → Apps → Installed apps → Minnal → ⋯ → Uninstall*
 | No reminders | Make sure Minnal is running (it starts at sign-in if you kept that option). In Windows Settings → System → Notifications, check that **Minnal** is allowed and **Do not disturb** is off. In Minnal, **Calendars → Reminders** must be ticked. |
 | A calendar shows nothing | Check that you pasted the *private* (secret) iCal link, not the public one. The Calendars page shows the last error for each calendar. |
 | "Windows protected your PC" or an antivirus warning | Expected for the unsigned beta. Compare the SHA-256 code first (step 2 above). If your antivirus removes Minnal, tell us. |
+| Edge says "Your connection to this app isn't secure" | Expected, and safe. Edge says this about any app that runs on your own PC without an internet certificate. Minnal talks only to the Edge window on the same PC: nothing crosses your network or the internet. Minnal never asks for a password (protection uses Windows Hello), so there is nothing for Edge to save. |
 | Something else | Write to us (below) and attach `%LOCALAPPDATA%\Minnal\server.log`, which records what the program did but never your tasks' text. |
 
 ## Known limitations
