@@ -95,7 +95,7 @@ The installer asks two things:
 - **Start Minnal when I sign in to Windows** (on by default). Keep this on if you want reminders while the Minnal window is closed.
 - **Put a Minnal shortcut on the desktop** (off by default).
 
-Minnal goes into `%LOCALAPPDATA%\Programs\Minnal`, with a **Minnal** entry in the Start menu. At the end, leave **Open Minnal now** ticked.
+Minnal goes into `%LOCALAPPDATA%\Programs\Minnal`, with **Minnal** and **Stop Minnal** entries in the Start menu. At the end, leave **Open Minnal now** ticked.
 
 ### 5. First run
 
@@ -135,7 +135,7 @@ On any list, each task has:
 | **Outbox** | Reminders you prepared, until you mark them sent |
 | **Logbook** | What you've finished |
 
-The **⚙** at the bottom of the side bar holds **Your data** (export, restore, usage counts), **Try the demo** and **About Minnal** (version, update check).
+The **⚙** at the bottom of the side bar holds **Your data** (export, restore, usage counts), **Try the demo**, **Help** (also the **?** key) and **About Minnal** (version, update check, Stop Minnal).
 
 ### Adding a task
 
@@ -163,6 +163,7 @@ Anything it doesn't recognise stays in the title.
 | **E** or **Enter** | Open the selected task |
 | **F** | Focus on the selected task |
 | **Delete** | Delete it (Undo appears) |
+| **?** | Help |
 | **Esc** | Close what's open |
 
 ### Repeating tasks
@@ -192,7 +193,9 @@ To turn the check off: ⚙ → About Minnal → untick **Check once a day**. Min
 
 Closing the Minnal window doesn't stop Minnal: it keeps running quietly so reminders still come. Open it again from the Start menu.
 
-To stop it completely (for example before a big Windows update), open **Task Manager** (Ctrl + Shift + Esc), find **Minnal**, and choose **End task**. Your data is safe; Minnal starts again when you open it, or at your next sign-in.
+To stop it completely (for example before a big Windows update), choose **Stop Minnal** in the Start menu, or ⚙ → **About Minnal** → **Stop Minnal**. Reminders pause until you open Minnal again, or until your next sign-in if it starts with Windows. Your data is safe.
+
+If Minnal doesn't respond, **Task Manager** (Ctrl + Shift + Esc) → **Minnal** → **End task** also works; your data is safe then too.
 
 ## Uninstalling
 
@@ -216,7 +219,7 @@ Windows **Settings → Apps → Installed apps → Minnal → ⋯ → Uninstall*
 This is a beta. Today:
 
 - Windows only, in English. No phone app yet.
-- No tray icon: stopping Minnal is through Task Manager (see above).
+- No tray icon yet: stop Minnal from the Start menu or ⚙ → About Minnal (see above).
 - Not signed with a paid certificate, so Windows warns on install.
 - Google sign-in only for testers added to the test list, and it asks you to sign in again weekly (Google's rule for apps in testing).
 - Outlook sign-in, working with AI assistants and the activity dashboard are **Coming soon** previews.
