@@ -172,7 +172,7 @@ When you finish a repeating task, the next one appears by itself, dated after bo
 
 ### Calendars and reminders
 
-- **Google:** Calendars → **Connect Google**. During the beta, Google sign-in works for testers who have been added to Minnal's Google test list, and Google asks you to sign in again about once a week. Ask us to add you.
+- **Google:** Calendars → **Connect Google**. During the beta, Google sign-in works for testers who have been added to Minnal's Google test list, and Google asks you to sign in again about once a week. Ask the person who invited you to add the Gmail you use. Google's sign-in page warns that it **hasn't verified** Minnal, because Minnal is still in testing: choose **Continue**, tick calendar access, and continue.
 - **Any calendar, including Google:** paste its *private iCal link*. The Calendars page shows where to find it in Google and Outlook. Minnal reads it every 5 minutes while it runs.
 - **Reminders** come as Windows notifications from **Minnal**. Switch them on or off, and set how many minutes before, under **Calendars → Reminders**. The **bell** at the top counts the ones you haven't seen, including any you missed while the PC was off.
 
